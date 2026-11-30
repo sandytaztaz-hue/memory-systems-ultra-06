@@ -19,6 +19,6 @@ elif 'city' in q:
  b=-1
  for e in E:
   if e['role']=='user'and e['owner']==u:
-   c=len(re.findall('(?:^|\s)[A-Z]',e.get('content')or''))
+   c=len(re.findall(r'(?:^|\s)[A-Z]',e.get('content')or''))
    if c>b:b=c;o=[e['id']]
 os.makedirs('/output',511,1);j.dump(o,open('/output/'+n[:-2]+'out','w'))
